@@ -1,3 +1,4 @@
 bandit/bandit*/password
 bandit/bandit*/.private
 *.private
+*.sshkey
